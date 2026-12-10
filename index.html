@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transit peer — Failboat agentic web demo</title>
+    <style>
+      body { margin: 0; background: #0b0f14; color: #e6edf3; font: 16px/1.6 system-ui, sans-serif; }
+      main { max-width: 720px; margin: 12vh auto; padding: 0 24px; }
+      h1 { font-size: 28px; margin: 0 0 8px; }
+      p { color: #93a4b8; }
+      code { background: #17202b; border-radius: 4px; padding: 2px 6px; color: #7ee2b8; }
+      a { color: #8ab4ff; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Transit peer site</h1>
+      <p>
+        This is a second origin in the
+        <a href="https://github.com/TheDub-lab/failboat">Failboat</a> demo. It
+        publishes a portable agent network called <code>transit</code>:
+      </p>
+      <p><code>https://YOUR-PAGES-URL/transit</code></p>
+      <p>
+        Open Failboat, enter that URL under <strong>Link a peer site</strong>,
+        and approve the consent prompt. The network is fetched from here as
+        public JSON, then runs in <em>your</em> browser on <em>your</em> router.
+        No key is ever sent to this site.
+      </p>
+      <p>
+        Public files:
+        <a href="agent-manifest.json">agent-manifest.json</a> ·
+        <a href="transit.network.json">transit.network.json</a>
+      </p>
+    </main>
+  </body>
+</html>
